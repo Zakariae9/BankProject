@@ -1,5 +1,5 @@
 #include "clsBankProject.hpp"
-#include "clsScreen.hpp"
+#include "Screens/clsScreen.hpp"
 #include <iomanip>
 
 void ReadClientInfo(clsBankClient& Client)
@@ -173,8 +173,12 @@ void	ShowTotalBalancesList()
 }
 
 // for compile the source code use the following command
-// g++ -Wall -Wextra -Werror clsBankProject.cpp clsPerson.cpp UtilityLibrary/clsUtils.cpp UtilityLibrary/Date/clsDate.cpp UtilityLibrary/Date/String/clsString.cpp UtilityLibrary/clsInputValidate.cpp GUI.cpp -g
-
+/*
+c++ -Wall -Wextra -Werror -I. -IUtilityLibrary -IUtilityLibrary/clsDate -IUtilityLibrary/InputValidate -IScreens -IPerson \
+clsBankProject.cpp Person/clsPerson.cpp UtilityLibrary/clsUtils.cpp \
+UtilityLibrary/clsDate/clsDate.cpp UtilityLibrary/clsDate/String/clsString.cpp \
+UtilityLibrary/InputValidate/clsInputValidate.cpp GUI.cpp Screens/clsScreen.cpp -g
+*/
 
 int main(void)
 {

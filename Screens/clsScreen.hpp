@@ -22,6 +22,7 @@ private:
 	static	void	_ShowTransactions();
 	static	void	_ManageUsers();
 	static	void	_Logout();
+	static	void	_GoBackMainMenue();
 public:
 	static	void	ShowMainMenue();
 	

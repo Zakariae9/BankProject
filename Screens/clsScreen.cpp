@@ -16,116 +16,101 @@ void	clsMainScreen::_PerformMainMenueOption(_enMainMenueOption Option)
 		{
 			system("clear");
 			_ShowClientsList();
+			_GoBackMainMenue();
 			break;
 		}
 		case _enMainMenueOption::eADDNewClient:
 		{
 			system("clear");
 			_ShowAddNewClient();
+			_GoBackMainMenue();
 			break;
 		}
 		case _enMainMenueOption::eDeleteClient:
 		{
 			system("clear");
 			_ShowDeleteClient();
+			_GoBackMainMenue();
 			break;
 		}
 		case _enMainMenueOption::eFindClient:
 		{
 			system("clear");
 			_ShowFindClient();
+			_GoBackMainMenue();
 			break;
 		}
 		case _enMainMenueOption::eUpdateClient:
 		{
 			system("clear");
 			_ShowUpdateClient();
+			_GoBackMainMenue();
 			break;
 		}
 		case _enMainMenueOption::eManageUsers:
 		{
 			system("clear");
 			_ManageUsers();
+			_GoBackMainMenue();
 			break;
 		}
 		case _enMainMenueOption::eTransactions:
 		{
 			system("clear");
 			_ShowTransactions();
+			_GoBackMainMenue();
 			break;
 		}
 		case _enMainMenueOption::eLogout:
 		{
 			system("clear");
 			_Logout();
+			_GoBackMainMenue();
 			break;
 		}
 
 	}
 }
-void	clsMainScreen::_ShowClientsList()
+
+void	clsMainScreen::_GoBackMainMenue()
 {
-	cout << "_ShowClientsList\n";
 	cout << "\t\tPress enykey to back main menue...";
 	cin.get();
 	cin.get();
-	clsMainScreen::ShowMainMenue();
+	system("clear");
+	ShowMainMenue();
+}
+void	clsMainScreen::_ShowClientsList()
+{
+	cout << "_ShowClientsList\n";
 }
 void	clsMainScreen::_ShowAddNewClient()
 {
 	cout << "_ShowAddNewClient\n";
-	cout << "\t\tPress enykey to back main menue...";
-	cin.get();
-	cin.get();
-	clsMainScreen::ShowMainMenue();
 }
 void	clsMainScreen::_ShowDeleteClient()
 {
 	cout << "_ShowDeleteClient\n";
-	cout << "\t\tPress enykey to back main menue...";
-	cin.get();
-	cin.get();
-	clsMainScreen::ShowMainMenue();
 }
 void	clsMainScreen::_ShowUpdateClient()
 {
 	cout << "_ShowUpdateClient\n";
-	cout << "\t\tPress enykey to back main menue...";
-	cin.get();
-	cin.get();
-	clsMainScreen::ShowMainMenue();
 }
 void	clsMainScreen::_ShowFindClient()
 {
 	cout << "_ShowFindClient\n";
-	cout << "\t\tPress enykey to back main menue...";
-	cin.get();
-	cin.get();
-	clsMainScreen::ShowMainMenue();
 }
 void	clsMainScreen::_ShowTransactions()
 {
 	cout << "_ShowTransactions\n";
-	cout << "\t\tPress enykey to back main menue...";
-	cin.get();
-	cin.get();
-	clsMainScreen::ShowMainMenue();
 }
 void	clsMainScreen::_ManageUsers()
 {
 	cout << "_ManageUsers\n";
-	cout << "\t\tPress enykey to back main menue...";
-	cin.get();
-	cin.get();
-	clsMainScreen::ShowMainMenue();
 }
 void	clsMainScreen::_Logout()
 {
 	cout << "_Logout\n";
-	cout << "\t\tPress enykey to back main menue...";
-	cin.get();
-	cin.get();
-	clsMainScreen::ShowMainMenue();
 }
 
 void	clsMainScreen::ShowMainMenue()
